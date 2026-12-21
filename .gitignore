@@ -1,0 +1,8 @@
+**/node_modules/
+**/__pycache__/
+.operit/
+types/
+typescript-*.tgz
+superpowers-v*.zip
+.github-upload.json
+*.log

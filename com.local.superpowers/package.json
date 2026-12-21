@@ -1,0 +1,9 @@
+{
+  "name": "com.local.superpowers",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ./node_modules/typescript/bin/tsc -p tsconfig.json && python3 build.py"
+  },
+  "devDependencies": {"typescript": "5.9.3"}
+}
